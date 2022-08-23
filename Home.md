@@ -14,3 +14,7 @@ I could have taken a class, but I had already failed math in a class. Also, I di
 | Single | Monthly | Annual |
 |--------|---------|--------|
 |$5 per month| $10 per month | Other|
+
+[About Squirrels](https://slate.com/technology/2022/08/splooting-squirrels-animals.html?utm_source=pocket-newtab-intl-en)
+
+[Salem Witch Trial](https://edition.cnn.com/2022/08/06/us/salem-witch-trials-exonerated-elizabeth-johnson-cec/index.html?utm_source=pocket-newtab-intl-en)
