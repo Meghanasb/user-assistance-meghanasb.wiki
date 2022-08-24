@@ -42,4 +42,4 @@ Let's make use of the Calculator App to sum up the prices.
 There, you go! We have the sum of our orders.
 
 
-
+[Interested in Algebra? Click here.](https://github.com/Meghanasb/user-assistance-meghanasb/wiki)
