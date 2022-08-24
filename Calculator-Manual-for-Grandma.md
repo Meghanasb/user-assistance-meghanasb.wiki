@@ -5,7 +5,7 @@
 
 [Calculating total price of your order](#How-to-calculate-total-price-of-your-order)
 
-##What can this App do?
+## What can this App do?
 Using the calculator App, you can:
 
 Perform the below operations on one or more numbers:
