@@ -29,7 +29,6 @@ Let's say you've ordered the below refreshments at a cafe.
 |2| Sandwich | $2 | 1|
 | | Total | $3 | | 
 
-![Sandwich_image](https://previews.123rf.com/images/amenic181/amenic1811312/amenic181131200133/24654646-coffee-cup-and-sandwich-on-wood.jpg)
 
 Let's make use of the Calculator App to sum up the prices.
 
